@@ -112,20 +112,20 @@
 ;;;;; tab-bar (bar, then inactive tabs a step up, then the active tab in the window's own colour)
    `(tab-bar                                      ((t (:foreground ,fg-dark :background ,bg-darker))))
    `(tab-bar-tab                                  ((t (:foreground ,fg :background ,bg :weight bold
-                                                                   :box (:line-width (4 . 2) :color ,bg)))))
+                                                                   :box (:line-width (8 . 2) :color ,bg)))))
    `(tab-bar-tab-inactive                         ((t (:foreground ,fg-dark :background ,bg-dark
-                                                                   :box (:line-width (4 . 2) :color ,bg-dark)))))
+                                                                   :box (:line-width (8 . 2) :color ,bg-dark)))))
    `(tab-bar-tab-group-current                    ((t (:inherit tab-bar-tab :foreground ,acme-blue))))
    `(tab-bar-tab-group-inactive                   ((t (:inherit tab-bar-tab-inactive :foreground ,acme-blue))))
 
 ;;;;; tab-line
    `(tab-line                                     ((t (:foreground ,fg-dark :background ,bg-darker))))
    `(tab-line-tab                                 ((t (:foreground ,fg :background ,bg
-                                                                   :box (:line-width (4 . 2) :color ,bg)))))
+                                                                   :box (:line-width (8 . 2) :color ,bg)))))
    `(tab-line-tab-current                         ((t (:foreground ,fg :background ,bg :weight bold
-                                                                   :box (:line-width (4 . 2) :color ,bg)))))
+                                                                   :box (:line-width (8 . 2) :color ,bg)))))
    `(tab-line-tab-inactive                        ((t (:foreground ,fg-dark :background ,bg-dark
-                                                                   :box (:line-width (4 . 2) :color ,bg-dark)))))
+                                                                   :box (:line-width (8 . 2) :color ,bg-dark)))))
    `(tab-line-tab-modified                        ((t (:foreground ,acme-red))))
    `(tab-line-highlight                           ((t (:foreground ,fg :background ,acme-cyan-light))))
    `(tab-line-close-highlight                     ((t (:foreground ,acme-red))))
