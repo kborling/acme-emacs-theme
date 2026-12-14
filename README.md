@@ -1,59 +1,73 @@
-<h3 align="center">Acme Emacs Theme</h3>
-<hr/>
+# Acme Theme
 
+A light Emacs theme with an old-school vibe, inspired by the Acme and Sam editors from Plan 9. It covers a wide range of packages, and its text colors meet WCAG AA contrast.
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/EmacsIcon.svg/120px-EmacsIcon.svg.png" />
-</p>
+This is a maintained fork of [Ian Y.E. Pan's acme-emacs-theme](https://github.com/ianpan870102/acme-emacs-theme), which was itself modified from [John Louis Del Rosario's plan9-theme](https://github.com/john2x/plan9-theme.el). All credit for the original design goes to them.
 
-<p align="center">
-<a href="https://github.com/ianpan870102/wilmersdorf-emacs-theme"><img src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" alt="Maintenance"></a>
-<a href="https://github.com/ianpan870102/acme-emacs-theme"><img src="https://img.shields.io/github/release/ianpan870102/acme-emacs-theme" alt="Version"></a>
-<a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://img.shields.io/badge/License-GPL%20v3-blue.svg" alt="GPL License"></a>
-</p>
+## Screenshots
 
-<p align="center">An Emacs theme with an old-school vibe</p>
+![Acme theme: C and a diff side by side, with the tab bar](./screenshots/code.png)
 
-<p align="center">Inspired by Plan 9 Acme & Sam</p>
+![Acme theme: Org notes beside dired](./screenshots/org.png)
 
-<br/>
-<br/>
+## Install
 
-#### Installation
+The `acme-theme` package on MELPA is the original upstream version, without this fork's changes. To use this fork, install it from source (Emacs 29+ for `:vc`):
 
-`acme-theme` is now on MELPA as a package (as of 19. June. 2020)! An example use-package declaration:
-
-```emacs-lisp
+```elisp
 (use-package acme-theme
-  :config
-  (load-theme 'acme t))
+  :vc (:url "https://github.com/kborling/acme-emacs-theme" :rev :newest)
+  :config (load-theme 'acme t))
 ```
 
-#### Customization options:
+Requires Emacs 28.1 or later.
 
-1. Setting `acme-theme-black-fg` to `t` turns the foreground into pure black instead of the default dark gray.
+## Options
 
-```emacs-lisp
-(setq acme-theme-black-fg t)
+```elisp
+(setq acme-theme-black-fg t)   ; pure black foreground instead of dark gray
 ```
 
-#### Screenshots
-#### Emacs with acme-theme.el
+Set it before loading the theme.
 
-![alt text](./screenshots/cpp.png)
+## Supported Packages
 
-<br/>
+Core: font-lock (including tree-sitter faces), mode-line, header-line, fringe, line numbers, isearch, diff-mode, ediff, smerge, dired, dired+, eshell, compilation, flymake, flyspell, show-paren, widgets and Customize
 
-![alt text](./screenshots/packages.png)
+Completion: corfu, vertico, orderless, marginalia, consult, embark, completion-preview, icomplete, ido, company, ivy, swiper, helm
 
-<br/>
-<br/>
+Org: org-mode, org-agenda, org-habit, org-modern, org-ref
 
-#### The original Acme editor (Sam has a similar color scheme)
+Development: eglot, lsp-mode, flycheck, magit, transient, vc-dir, vc-annotate, log-view, diff-hl, git-gutter, which-key, js2-mode, web-mode, clojure-mode, ledger
 
-![alt text](./screenshots/acme-og.png)
+Terminal: term, ansi-color, eat, vterm
 
-Copyright© 2020-2021 Ian Y.E. Pan
+UI: tab-bar, tab-line, outline, rainbow-delimiters, hl-todo, hl-line, highlight-symbol, highlight-numbers, indent-guide, fill-column-indicator, which-func, smart-mode-line, powerline, spaceline, nano
+
+Apps: mu4e, notmuch, gnus, message, erc, elfeed, shr/eww, deft, gptel, deadgrep, helpful
+
+Misc: sly, slime, anzu, flx, origami, paren-face, yascroll, bookmark, eldoc
+
+## Accessibility
+
+Text colors meet the WCAG AA contrast ratio (4.5:1) on every background the theme uses. Compared with the original:
+
+| Color   | Original  | Now       | Used for                                         |
+|---------|-----------|-----------|--------------------------------------------------|
+| fg-dark | `#988D6D` | `#605844` | inactive tabs, shadow text, magit context         |
+| fg-alt  | `#B8B09A` | `#6E654D` | disabled items, Org block delimiters              |
+| yellow  | `#888838` | `#68682B` | doc strings, warnings, annotations, Org TODO      |
+
+## The original Acme editor
+
+Sam has a similar color scheme.
+
+![The original Acme editor](./screenshots/acme-og.png)
+
+## License
+
+Copyright © 2020-2021 Ian Y.E. Pan\
+Copyright © 2026 Kevin Borling (fork modifications)
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

@@ -1,0 +1,23 @@
+#+TITLE: Ring buffer notes
+#+AUTHOR: Plan 9 fan
+
+* DONE Write ring_write
+  CLOSED: [2026-12-12 Sat 10:14]
+* TODO Report overlong lines  :bug:
+  SCHEDULED: <2026-12-15 Mon>
+  ~ring_read_line~ silently waits forever on a line longer than ~max~.
+  Options:
+  - return =false= and drop the bytes
+  - grow the caller's buffer
+* Benchmarks
+** Throughput by capacity
+| capacity | MB/s | notes          |
+|----------+------+----------------|
+|     1024 |  812 | fits in L1     |
+|     4096 |  794 | default        |
+|    65536 |  640 | L2 misses show |
+** Reproduce
+#+begin_src sh
+cc -O2 -o bench bench.c ring.c && ./bench --cap 4096
+#+end_src
+See [[https://9p.io/plan9/][Plan 9]] for the editor this theme is named after.
