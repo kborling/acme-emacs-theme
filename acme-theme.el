@@ -1,10 +1,14 @@
 ;;; acme-theme.el --- A color theme based on Acme & Sam from Plan 9  -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2020 Ian Yi-En Pan
+;; Copyright (C) 2026 Kevin Borling (fork modifications)
 
-;; Author: Ian Y.E. Pan
-;; URL: https://github.com/ianpan870102/acme-emacs-theme
-;; Version: 1.0.0
+;; Original Author: Ian Y.E. Pan
+;; Maintainer: Kevin Borling
+;; URL: https://github.com/kborling/acme-emacs-theme
+;; Original URL: https://github.com/ianpan870102/acme-emacs-theme
+;; Version: 1.1.0
+;; Package-Requires: ((emacs "28.1"))
 
 ;; This program is free software; you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by
@@ -21,6 +25,13 @@
 
 ;;; Commentary:
 ;; A color theme for Emacs based on Acme & Sam from Plan 9
+;;
+;; This is a maintained fork with:
+;; - Broad package coverage (completion, magit, org, mail, terminals,
+;;   tree-sitter and more), on par with uwu-theme and fleury-theme
+;; - Styled tab-bar and tab-line
+;; - Palette adjusted so text colors meet WCAG AA contrast (4.5:1)
+;; - Obsolete and nonexistent faces removed
 
 ;;; Credits:
 ;; This theme was modified from John Louis Del Rosario's plan9-theme.el
@@ -112,20 +123,20 @@
 ;;;;; tab-bar (bar, then inactive tabs a step up, then the active tab in the window's own colour)
    `(tab-bar                                      ((t (:foreground ,fg-dark :background ,bg-darker))))
    `(tab-bar-tab                                  ((t (:foreground ,fg :background ,bg :weight bold
-                                                                   :box (:line-width (8 . 2) :color ,bg)))))
+                                                                   :box (:line-width (14 . 2) :color ,bg)))))
    `(tab-bar-tab-inactive                         ((t (:foreground ,fg-dark :background ,bg-dark
-                                                                   :box (:line-width (8 . 2) :color ,bg-dark)))))
+                                                                   :box (:line-width (14 . 2) :color ,bg-dark)))))
    `(tab-bar-tab-group-current                    ((t (:inherit tab-bar-tab :foreground ,acme-blue))))
    `(tab-bar-tab-group-inactive                   ((t (:inherit tab-bar-tab-inactive :foreground ,acme-blue))))
 
 ;;;;; tab-line
    `(tab-line                                     ((t (:foreground ,fg-dark :background ,bg-darker))))
    `(tab-line-tab                                 ((t (:foreground ,fg :background ,bg
-                                                                   :box (:line-width (8 . 2) :color ,bg)))))
+                                                                   :box (:line-width (14 . 2) :color ,bg)))))
    `(tab-line-tab-current                         ((t (:foreground ,fg :background ,bg :weight bold
-                                                                   :box (:line-width (8 . 2) :color ,bg)))))
+                                                                   :box (:line-width (14 . 2) :color ,bg)))))
    `(tab-line-tab-inactive                        ((t (:foreground ,fg-dark :background ,bg-dark
-                                                                   :box (:line-width (8 . 2) :color ,bg-dark)))))
+                                                                   :box (:line-width (14 . 2) :color ,bg-dark)))))
    `(tab-line-tab-modified                        ((t (:foreground ,acme-red))))
    `(tab-line-highlight                           ((t (:foreground ,fg :background ,acme-cyan-light))))
    `(tab-line-close-highlight                     ((t (:foreground ,acme-red))))
