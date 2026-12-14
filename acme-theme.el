@@ -45,9 +45,9 @@
       (bg-alt          "#EFEFD8")
       (bg-dark         "#E5E5D0")
       (fg              (if acme-theme-black-fg "#000000" "#444444")) ; default fg
-      (fg-alt          "#B8B09A")
-      (fg-dark         "#988D6D")
-      (fg-light        "#CCCCB7")
+      (fg-alt          "#6E654D")
+      (fg-dark         "#605844")
+      (fg-light        "#CCCCB7") ; borders and separators only, too light for text
       (highlight       "#E8EB98")
       (highlight-alt   "#E8EBC8")
 
@@ -285,7 +285,7 @@
    `(diredp-file-suffix                           ((t (:foreground ,acme-yellow))))
    `(diredp-flag-mark                             ((t (:foreground ,acme-cyan))))
    `(diredp-flag-mark-line                        ((t (:foreground ,acme-cyan))))
-   `(diredp-ignored-file-name                     ((t (:foreground ,fg-light))))
+   `(diredp-ignored-file-name                     ((t (:foreground ,fg-alt))))
    `(diredp-link-priv                             ((t (:foreground ,acme-purple))))
    `(diredp-mode-line-flagged                     ((t (:foreground ,acme-yellow))))
    `(diredp-mode-line-marked                      ((t (:foreground ,acme-yellow))))
@@ -319,7 +319,7 @@
    `(erc-prompt-face                              ((t (:foreground ,acme-green :background ,acme-green-light :weight normal))))
    `(erc-timestamp-face                           ((t (:foreground ,acme-green :background ,acme-green-light))))
    `(erc-direct-msg-face                          ((t (:inherit erc-default))))
-   `(erc-notice-face                              ((t (:foreground ,fg-light))))
+   `(erc-notice-face                              ((t (:foreground ,fg-alt))))
    `(erc-input-face                               ((t (:foreground ,fg :background ,bg-alt))))
    `(erc-current-nick-face                        ((t (:foreground ,fg :background ,acme-cyan-light :weight normal
                                                                    :box (:line-width 1 :style released-button)))))
@@ -590,7 +590,7 @@
    `(vc-annotate-face-FF3FFF                      ((t (:foreground ,acme-purple :background ,bg))))
 
 ;;;;; paren-face
-   `(parenthesis                                  ((t (:foreground "#CCCCB7"))))
+   `(parenthesis                                  ((t (:foreground ,fg-alt))))
 
 ;;;;; rainbow-delimiters
    `(rainbow-delimiters-depth-1-face              ((t (:foreground ,acme-green))))
