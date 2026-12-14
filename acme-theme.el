@@ -57,7 +57,7 @@
       (acme-cyan-light      "#A8EFEB")
       (acme-red             "#880000")
       (acme-red-light       "#F8E8E8")
-      (acme-yellow          "#888838")
+      (acme-yellow          "#68682B")
       (acme-yellow-light    "#F8FCE8")
       (acme-green           "#005500")
       (acme-green-alt       "#006600")
@@ -608,7 +608,7 @@
    `(rainbow-delimiters-depth-12-face             ((t (:foreground ,acme-yellow))))
 
 ;;;;; show-paren
-   `(show-paren-mismatch                          ((t (:foreground ,acme-yellow :background ,acme-red :weight normal))))
+   `(show-paren-mismatch                          ((t (:foreground ,acme-red-light :background ,acme-red :weight normal))))
    `(show-paren-match                             ((t (:foreground ,fg :background ,acme-cyan-light :weight normal))))
 
 ;;;;; mode-line/sml-mode-line
