@@ -534,7 +534,7 @@
    `(magit-diff-hunk-heading-highlight            ((t (:background ,acme-cyan-light))))
    `(magit-diff-added                             ((t (:foreground ,acme-green :background ,acme-green-light))))
    `(magit-diff-removed                           ((t (:foreground ,acme-red :background ,acme-red-light))))
-   `(magit-diff-context                           ((t (:foreground ,fg-dark :background nil))))
+   `(magit-diff-context                           ((t (:foreground ,fg-dark))))
    `(magit-diff-added-highlight                   ((t (:foreground ,acme-green :background ,acme-green-light))))
    `(magit-diff-removed-highlight                 ((t (:foreground ,acme-red :background ,acme-red-light))))
    `(magit-diff-context-highlight                 ((t (:foreground ,fg-dark :background ,bg-alt))))
