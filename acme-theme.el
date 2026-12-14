@@ -140,16 +140,9 @@
    `(icomplete-section                            ((t (:foreground ,acme-green :weight bold))))
 
 ;;;;; compilation
-   `(compilation-column-face                      ((t (:foreground ,acme-yellow :background ,acme-yellow-light))))
    `(compilation-column-number                    ((t (:foreground ,acme-yellow :background ,acme-yellow-light))))
-   `(compilation-error-face                       ((t (:foreground ,acme-red :weight normal :underline t))))
-   `(compilation-face                             ((t (:foreground ,fg))))
-   `(compilation-info-face                        ((t (:foreground ,acme-blue))))
    `(compilation-info                             ((t (:foreground ,acme-blue :underline t))))
-   `(compilation-line-face                        ((t (:foreground ,acme-purple))))
    `(compilation-line-number                      ((t (:foreground ,acme-yellow :background ,acme-yellow-light))))
-   `(compilation-message-face                     ((t (:foreground ,acme-blue))))
-   `(compilation-warning-face                     ((t (:foreground ,acme-yellow :weight normal :underline t))))
    `(compilation-mode-line-exit                   ((t (:foreground ,acme-cyan :weight normal))))
    `(compilation-mode-line-fail                   ((t (:foreground ,acme-red :weight normal))))
    `(compilation-mode-line-run                    ((t (:foreground ,acme-purple :weight normal))))
@@ -169,10 +162,6 @@
                                                    (t (:foreground ,acme-red :underline t))))
 
 ;;;;; grep
-   `(grep-context-face                            ((t (:foreground ,fg-alt))))
-   `(grep-error-face                              ((t (:foreground ,acme-red :weight normal :underline t))))
-   `(grep-hit-face                                ((t (:foreground ,acme-purple :weight normal))))
-   `(grep-match-face                              ((t (:foreground ,acme-cyan :weight normal))))
    `(match                                        ((t (:background ,acme-cyan :foreground ,acme-cyan-light))))
 
 ;;;;; ag
@@ -237,17 +226,11 @@
 
 ;;;; Third-party
 
-
 ;;;;; anzu
    `(anzu-mode-line                               ((t (:foreground ,acme-yellow :background ,acme-yellow-light :weight normal))))
 
 ;;;;; clojure-mode
    `(clojure-interop-method-face                  ((t (:inherit font-lock-function-name-face))))
-
-;;;;; clojure-test-mode
-   `(clojure-test-failure-face                    ((t (:foreground ,acme-red :weight normal :underline t))))
-   `(clojure-test-error-face                      ((t (:foreground ,acme-red :weight normal :underline t))))
-   `(clojure-test-success-face                    ((t (:foreground ,acme-green :weight normal :underline t))))
 
 ;;;;; diff
    `(diff-added                                   ((,class (:foreground ,fg :background ,acme-green-light))
@@ -257,7 +240,6 @@
    `(diff-removed                                 ((,class (:foreground ,fg :background ,acme-red-light))
                                                    (t (:foreground ,fg :background ,acme-red-light))))
    `(diff-refine-added                            ((t :inherit diff-added :background ,acme-green-light :weight bold :underline t)))
-   `(diff-refine-change                           ((t :inherit diff-changed :weight normal)))
    `(diff-refine-removed                          ((t :inherit diff-removed :background ,acme-red-light :weight bold :underline t)))
    `(diff-header                                  ((,class (:foreground ,fg :weight normal))
                                                    (t (:foreground ,acme-purple-light :weight normal))))
@@ -338,7 +320,6 @@
    `(erc-timestamp-face                           ((t (:foreground ,acme-green :background ,acme-green-light))))
    `(erc-direct-msg-face                          ((t (:inherit erc-default))))
    `(erc-notice-face                              ((t (:foreground ,fg-light))))
-   `(erc-highlight-face                           ((t (:background ,highlight))))
    `(erc-input-face                               ((t (:foreground ,fg :background ,bg-alt))))
    `(erc-current-nick-face                        ((t (:foreground ,fg :background ,acme-cyan-light :weight normal
                                                                    :box (:line-width 1 :style released-button)))))
@@ -363,8 +344,8 @@
    `(company-tooltip-selection                    ((t (:background ,acme-cyan-light))))
    `(company-tooltip-common                       ((t (:foreground ,acme-blue :bold t))))
    `(company-tooltip-annotation                   ((t (:foreground ,acme-yellow :italic t)))) ; parameter hints etc.
-   `(company-scrollbar-fg                         ((t (:background ,acme-cyan))))
-   `(company-scrollbar-bg                         ((t (:background ,acme-cyan-light))))
+   `(company-tooltip-scrollbar-thumb              ((t (:background ,acme-cyan))))
+   `(company-tooltip-scrollbar-track              ((t (:background ,acme-cyan-light))))
    `(company-preview-common                       ((t (:foreground ,fg :background ,acme-cyan-light))))
    `(company-preview                              ((t (:foreground ,fg-dark :background ,acme-cyan-light))))
    `(company-tooltip-common-selection             ((t (:foreground ,acme-blue :bold t))))
@@ -502,9 +483,6 @@
    `(js2-function-param                           ((t (:foreground ,fg))))
    `(js2-external-variable                        ((t (:foreground ,acme-cyan))))
 
-;;;;; linum-mode
-   `(linum                                        ((t (:foreground ,fg-light))))
-
 ;;;;; lsp-mode
    `(lsp-face-highlight-textual                   ((t (:background ,bg-dark))))
    `(lsp-face-highlight-read                      ((t (:background ,acme-purple-light))))
@@ -605,11 +583,8 @@
    `(vc-dir-mark-indicator                        ((t (:foreground ,acme-purple :weight bold))))
    `(vc-dir-status-edited                         ((t (:foreground ,acme-yellow))))
    `(vc-dir-status-up-to-date                     ((t (:foreground ,acme-green))))
-   `(vc-dir-status-added                          ((t (:foreground ,acme-green :weight bold))))
-   `(vc-dir-status-removed                        ((t (:foreground ,acme-red :weight bold))))
-   `(vc-dir-status-conflict                       ((t (:foreground ,acme-red :weight bold :underline t))))
+   `(vc-dir-status-warning                       ((t (:foreground ,acme-red :weight bold))))
    `(vc-dir-status-ignored                        ((t (:foreground ,fg-alt))))
-   `(vc-dir-status-unregistered                   ((t (:foreground ,acme-cyan))))
    `(vc-annotate-face-3F3FFF                      ((t (:foreground ,acme-blue :background ,bg))))
    `(vc-annotate-face-FF3F3F                      ((t (:foreground ,acme-red :background ,bg))))
    `(vc-annotate-face-3FFF3F                      ((t (:foreground ,acme-green :background ,bg))))
@@ -619,10 +594,6 @@
 
 ;;;;; paren-face
    `(parenthesis                                  ((t (:foreground "#CCCCB7"))))
-
-;;;;; project-explorer
-   `(pe/file-face                                 ((t (:foreground ,fg))))
-   `(pe/directory-face                            ((t (:foreground ,acme-blue :weight normal))))
 
 ;;;;; rainbow-delimiters
    `(rainbow-delimiters-depth-1-face              ((t (:foreground ,acme-green))))
@@ -723,7 +694,6 @@
    `(org-agenda-date                              ((t (:foreground ,acme-cyan))))
    `(org-agenda-structure                         ((t (:foreground ,acme-purple))))
    `(org-block                                    ((t (:foreground ,fg :background ,bg-alt :extend t))))
-   `(org-block-background                         ((t (:background ,bg-alt :extend t))))
    `(org-block-begin-line                         ((t (:foreground ,fg-alt :background ,bg-dark :italic t :extend t))))
    `(org-block-end-line                           ((t (:foreground ,fg-alt :background ,bg-dark :italic t :extend t))))
    `(org-link                                     ((t (:inherit link :underline t))))
@@ -741,7 +711,6 @@
    `(org-scheduled-today                          ((t (:foreground ,acme-blue :weight bold))))
    `(org-scheduled-previously                     ((t (:foreground ,acme-red))))
    `(org-upcoming-deadline                        ((t (:foreground ,acme-yellow))))
-   `(org-deadline-announce                        ((t (:foreground ,acme-red))))
    `(org-time-grid                                ((t (:foreground ,fg-dark))))
    `(org-agenda-date-today                        ((t (:foreground ,acme-cyan :weight bold :underline t))))
    `(org-column                                   ((t (:background ,bg-alt))))
@@ -820,7 +789,6 @@
    `(message-header-to                            ((t (:foreground ,acme-blue))))
    `(message-header-subject                       ((t (:foreground ,acme-blue))))
    `(message-header-other                         ((t (:foreground ,acme-blue))))
-   `(message-cited-text                           ((t (:inherit font-lock-comment-face))))
    `(message-cited-text-1                         ((t (:foreground ,acme-green))))
    `(message-cited-text-2                         ((t (:foreground ,acme-blue))))
    `(message-cited-text-3                         ((t (:foreground ,acme-purple))))
@@ -834,19 +802,11 @@
    `(mu4e-replied-face                            ((t (:foreground ,fg-dark))))
    `(mu4e-trashed-face                            ((t (:foreground ,fg-alt :strike-through t))))
    `(mu4e-warning-face                            ((t (:foreground ,acme-red :weight bold))))
-   `(mu4e-view-url-number-face                    ((t (:foreground ,acme-yellow))))
-   `(mu4e-view-contact-face                       ((t (:foreground ,fg))))
-   `(mu4e-view-header-key-face                    ((t (:inherit message-header-name))))
-   `(mu4e-view-header-value-face                  ((t (:foreground ,acme-blue))))
-   `(mu4e-view-link-face                          ((t (:inherit link))))
-   `(mu4e-view-special-header-value-face          ((t (:foreground ,acme-cyan))))
-   `(mu4e-cited-1-face                            ((t (:inherit message-cited-text-1))))
-   `(mu4e-cited-2-face                            ((t (:inherit message-cited-text-2))))
-   `(mu4e-cited-3-face                            ((t (:inherit message-cited-text-3))))
-   `(mu4e-cited-4-face                            ((t (:inherit message-cited-text-4))))
-   `(mu4e-cited-5-face                            ((t (:foreground ,acme-cyan))))
-   `(mu4e-cited-6-face                            ((t (:foreground ,acme-red))))
-   `(mu4e-cited-7-face                            ((t (:foreground ,fg-dark))))
+   `(mu4e-url-number-face                         ((t (:foreground ,acme-yellow))))
+   `(mu4e-contact-face                            ((t (:foreground ,fg))))
+   `(mu4e-header-key-face                         ((t (:inherit message-header-name))))
+   `(mu4e-link-face                               ((t (:inherit link))))
+   `(mu4e-special-header-value-face               ((t (:foreground ,acme-cyan))))
 
 ;;;;; gnus
    `(gnus-group-mail-1                            ((t (:weight bold :inherit gnus-group-mail-1-empty))))
@@ -912,7 +872,7 @@
    `(notmuch-crypto-signature-good-key            ((t (:foreground ,acme-yellow :background ,acme-yellow-light))))
    `(notmuch-crypto-signature-unknown             ((t (:foreground ,acme-red :background ,acme-red-light))))
    `(notmuch-hello-logo-background                ((t (:background ,bg))))
-   `(notmuch-wash-cited-text                      ((t (:inherit message-cited-text))))
+   `(notmuch-wash-cited-text                      ((t (:inherit message-cited-text-1))))
    `(notmuch-message-summary-face                 ((t (:background ,bg-alt :extend t))))
    `(notmuch-tag-face                             ((t (:foreground ,acme-purple))))
    `(notmuch-tag-unread                           ((t (:foreground ,acme-blue))))
@@ -941,8 +901,6 @@
    `(term-color-magenta                           ((,class (:foreground ,acme-purple :background ,acme-purple))))
    `(term-color-cyan                              ((,class (:foreground ,acme-cyan :background ,acme-cyan))))
    `(term-color-white                             ((,class (:foreground ,fg :background ,fg))))
-   `(term-default-fg-color                        ((t (:foreground ,fg))))
-   `(term-default-bg-color                        ((t (:background ,bg))))
 
 ;;;;; ansi-color (Emacs 28+)
    `(ansi-color-black                             ((t (:foreground ,fg :background ,fg))))
@@ -986,7 +944,6 @@
    `(eshell-ls-symlink                            ((t (:foreground ,acme-cyan))))
 
 ;;;;; fill-column-indicator
-   `(fci-rule-color                               ((t (:foreground ,highlight-alt))))
    `(fill-column-indicator                        ((t (:foreground ,highlight-alt))))
 
 ;;;;; flycheck
