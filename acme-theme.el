@@ -44,6 +44,7 @@
       (bg              "#FFFFE8") ; default bg
       (bg-alt          "#EFEFD8")
       (bg-dark         "#E5E5D0")
+      (bg-darker       "#D8D8C0") ; tab-bar/tab-line background
       (fg              (if acme-theme-black-fg "#000000" "#444444")) ; default fg
       (fg-alt          "#6E654D")
       (fg-dark         "#605844")
@@ -108,21 +109,21 @@
    `(custom-group-tag                             ((t (:foreground ,acme-blue :weight bold :height 1.2))))
    `(custom-state                                 ((t (:foreground ,acme-green))))
 
-;;;;; tab-bar
-   `(tab-bar                                      ((t (:foreground ,fg-dark :background ,bg-dark))))
-   `(tab-bar-tab                                  ((t (:foreground ,fg :background ,acme-blue-light :weight bold
-                                                                   :box (:line-width (4 . 2) :color ,acme-blue-light)))))
+;;;;; tab-bar (bar, then inactive tabs a step up, then the active tab in the window's own colour)
+   `(tab-bar                                      ((t (:foreground ,fg-dark :background ,bg-darker))))
+   `(tab-bar-tab                                  ((t (:foreground ,fg :background ,bg :weight bold
+                                                                   :box (:line-width (4 . 2) :color ,bg)))))
    `(tab-bar-tab-inactive                         ((t (:foreground ,fg-dark :background ,bg-dark
                                                                    :box (:line-width (4 . 2) :color ,bg-dark)))))
    `(tab-bar-tab-group-current                    ((t (:inherit tab-bar-tab :foreground ,acme-blue))))
    `(tab-bar-tab-group-inactive                   ((t (:inherit tab-bar-tab-inactive :foreground ,acme-blue))))
 
 ;;;;; tab-line
-   `(tab-line                                     ((t (:foreground ,fg-dark :background ,bg-dark))))
-   `(tab-line-tab                                 ((t (:foreground ,fg :background ,bg-alt
-                                                                   :box (:line-width (4 . 2) :color ,bg-alt)))))
-   `(tab-line-tab-current                         ((t (:foreground ,fg :background ,acme-blue-light :weight bold
-                                                                   :box (:line-width (4 . 2) :color ,acme-blue-light)))))
+   `(tab-line                                     ((t (:foreground ,fg-dark :background ,bg-darker))))
+   `(tab-line-tab                                 ((t (:foreground ,fg :background ,bg
+                                                                   :box (:line-width (4 . 2) :color ,bg)))))
+   `(tab-line-tab-current                         ((t (:foreground ,fg :background ,bg :weight bold
+                                                                   :box (:line-width (4 . 2) :color ,bg)))))
    `(tab-line-tab-inactive                        ((t (:foreground ,fg-dark :background ,bg-dark
                                                                    :box (:line-width (4 . 2) :color ,bg-dark)))))
    `(tab-line-tab-modified                        ((t (:foreground ,acme-red))))
